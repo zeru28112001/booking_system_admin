@@ -13,7 +13,7 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
     return (
       <div className="flex h-screen w-full items-center justify-center bg-zinc-950 text-zinc-400">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-8 w-8 animate-spin rounded-full border-2 border-indigo-500 border-t-transparent" />
+          <div className="h-8 w-8 animate-spin rounded-full border-2 border-brand-500 border-t-transparent" />
           <p className="text-xs font-medium text-zinc-400">
             {isLoading ? 'Verifying session...' : 'Redirecting to login...'}
           </p>

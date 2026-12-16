@@ -203,7 +203,7 @@ export default function BannersPage() {
             <Button
               onClick={handleOpenCreate}
               size="sm"
-              className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs gap-2 shadow-lg shadow-indigo-600/20"
+              className="bg-brand-600 hover:bg-brand-500 text-white text-xs gap-2 shadow-lg shadow-brand-600/20"
             >
               <Plus className="h-4 w-4" /> Add Promo Banner
             </Button>
@@ -213,7 +213,7 @@ export default function BannersPage() {
         {/* Banners Grid */}
         {isBannersLoading ? (
           <div className="p-12 text-center text-zinc-500">
-            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
             <p className="text-xs">Loading promo banners...</p>
           </div>
         ) : banners.length === 0 ? (
@@ -262,13 +262,13 @@ export default function BannersPage() {
                     </div>
 
                     <CardHeader className="py-3 space-y-1.5">
-                      <div className="flex items-center justify-between text-[11px] text-indigo-400 font-semibold">
-                        <span className="inline-flex items-center gap-1 bg-indigo-500/10 px-2 py-0.5 rounded border border-indigo-500/20">
+                      <div className="flex items-center justify-between text-[11px] text-brand-400 font-semibold">
+                        <span className="inline-flex items-center gap-1 bg-brand-500/10 px-2 py-0.5 rounded border border-brand-500/20">
                           <ArrowUpDown className="h-3 w-3" /> Priority #{b.sortOrder ?? 0}
                         </span>
                         {categoryName && (
                           <span className="inline-flex items-center gap-1 text-zinc-400 bg-zinc-800/60 px-2 py-0.5 rounded text-[10px]">
-                            <Tag className="h-3 w-3 text-indigo-400" /> {categoryName}
+                            <Tag className="h-3 w-3 text-brand-400" /> {categoryName}
                           </span>
                         )}
                       </div>
@@ -327,7 +327,7 @@ export default function BannersPage() {
                   id="bannerTitle"
                   placeholder="e.g., 20% OFF Summer Spa Special"
                   {...register('title')}
-                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                 />
                 {errors.title && (
                   <p className="text-xs text-red-400">{errors.title.message}</p>
@@ -342,7 +342,7 @@ export default function BannersPage() {
                   id="bannerSub"
                   placeholder="e.g., Book today and get premium relaxation services."
                   {...register('subtitle')}
-                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                 />
                 {errors.subtitle && (
                   <p className="text-xs text-red-400">{errors.subtitle.message}</p>
@@ -357,7 +357,7 @@ export default function BannersPage() {
                   id="bannerImg"
                   placeholder="https://images.unsplash.com/photo-..."
                   {...register('imageUrl')}
-                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                 />
               </div>
 
@@ -411,7 +411,7 @@ export default function BannersPage() {
                     type="number"
                     min={0}
                     {...register('sortOrder', { valueAsNumber: true })}
-                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs text-center focus-visible:ring-indigo-500 h-9"
+                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs text-center focus-visible:ring-brand-500 h-9"
                   />
                   <Button
                     type="button"
@@ -453,7 +453,7 @@ export default function BannersPage() {
                 >
                   Cancel
                 </Button>
-                <Button type="submit" disabled={saveMutation.isPending} className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs">
+                <Button type="submit" disabled={saveMutation.isPending} className="bg-brand-600 hover:bg-brand-500 text-white text-xs">
                   {saveMutation.isPending ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Save Banner'}
                 </Button>
               </DialogFooter>

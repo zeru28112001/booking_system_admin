@@ -122,7 +122,7 @@ export default function ProfileRequestsPage() {
         {/* Content list */}
         {isLoading ? (
           <div className="p-12 text-center text-zinc-500">
-            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
             <p className="text-xs">Loading pending profile update requests...</p>
           </div>
         ) : requests.length === 0 ? (
@@ -165,8 +165,8 @@ export default function ProfileRequestsPage() {
                             <span className="text-zinc-400 line-through text-[11px]">
                               {req.currentValues?.[key] ? String(req.currentValues[key]) : 'None'}
                             </span>
-                            <ArrowRight className="h-3 w-3 text-indigo-400 shrink-0" />
-                            <span className="text-indigo-300 font-semibold">{String(value)}</span>
+                            <ArrowRight className="h-3 w-3 text-brand-400 shrink-0" />
+                            <span className="text-brand-300 font-semibold">{String(value)}</span>
                           </div>
                         </div>
                       ))}

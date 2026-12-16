@@ -49,7 +49,7 @@ export function ConfirmDialog({
                 <AlertTriangle className="w-5 h-5" />
               </div>
             ) : (
-              <div className="p-2 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+              <div className="p-2 rounded-full bg-brand-500/10 text-brand-400 border border-brand-500/20">
                 <Info className="w-5 h-5" />
               </div>
             )}
@@ -82,7 +82,7 @@ export function ConfirmDialog({
                 ? 'bg-red-600 hover:bg-red-700 text-white font-medium'
                 : variant === 'warning'
                 ? 'bg-amber-600 hover:bg-amber-700 text-white font-medium'
-                : 'bg-indigo-600 hover:bg-indigo-700 text-white font-medium'
+                : 'bg-brand-600 hover:bg-brand-700 text-white font-medium'
             }
           >
             {isLoading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}

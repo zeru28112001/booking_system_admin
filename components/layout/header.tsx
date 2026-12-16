@@ -28,13 +28,13 @@ export function Header() {
           <DropdownMenuTrigger className="relative h-10 flex items-center gap-3 px-3 hover:bg-zinc-900 rounded-full outline-none transition-colors cursor-pointer">
             <Avatar className="h-8 w-8 border border-zinc-700">
               <AvatarImage src={user?.avatarUrl} alt={user?.fullName || 'Admin'} />
-              <AvatarFallback className="bg-indigo-600 text-white font-bold text-xs">
+              <AvatarFallback className="bg-brand-600 text-white font-bold text-xs">
                 {user?.fullName ? user.fullName.substring(0, 2).toUpperCase() : 'AD'}
               </AvatarFallback>
             </Avatar>
             <div className="text-left hidden sm:block">
               <p className="text-xs font-semibold text-zinc-100">{user?.fullName || 'Admin User'}</p>
-              <p className="text-[10px] text-indigo-400 font-mono font-medium">System Administrator</p>
+              <p className="text-[10px] text-brand-400 font-mono font-medium">System Administrator</p>
             </div>
           </DropdownMenuTrigger>
           <DropdownMenuContent className="w-56 bg-zinc-900 border-zinc-800 text-zinc-200" align="end">

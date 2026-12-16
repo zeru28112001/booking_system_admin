@@ -246,7 +246,7 @@ export default function ProvidersPage() {
                 setIsCreateOpen(true);
               }}
               size="sm"
-              className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs gap-1.5"
+              className="bg-brand-600 hover:bg-brand-500 text-white text-xs gap-1.5"
             >
               <Plus className="h-3.5 w-3.5" />
               Create Provider
@@ -298,7 +298,7 @@ export default function ProvidersPage() {
               placeholder="Search providers..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-9 bg-zinc-900 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+              className="pl-9 bg-zinc-900 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
             />
           </div>
         </div>
@@ -313,7 +313,7 @@ export default function ProvidersPage() {
           <CardContent className="p-0">
             {isLoading || isAuthLoading ? (
               <div className="p-12 text-center text-zinc-500">
-                <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+                <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
                 <p className="text-xs">Loading provider accounts...</p>
               </div>
             ) : filteredProviders.length === 0 ? (
@@ -416,7 +416,7 @@ export default function ProvidersPage() {
                     setLimit(Number(e.target.value));
                     setPage(1);
                   }}
-                  className="bg-zinc-950 border border-zinc-800 text-zinc-200 rounded px-2 py-1 text-xs focus:outline-none focus:border-indigo-500"
+                  className="bg-zinc-950 border border-zinc-800 text-zinc-200 rounded px-2 py-1 text-xs focus:outline-none focus:border-brand-500"
                 >
                   <option value={5}>5</option>
                   <option value={10}>10</option>
@@ -582,7 +582,7 @@ export default function ProvidersPage() {
                   <Label className="text-xs text-zinc-300">Category *</Label>
                   <select
                     {...createForm.register('categoryId')}
-                    className="w-full bg-zinc-950 border border-zinc-800 text-zinc-100 rounded-md px-3 py-2 text-xs focus:outline-none focus:border-indigo-500"
+                    className="w-full bg-zinc-950 border border-zinc-800 text-zinc-100 rounded-md px-3 py-2 text-xs focus:outline-none focus:border-brand-500"
                   >
                     <option value="">Select Category...</option>
                     {categories.map((c) => (
@@ -648,7 +648,7 @@ export default function ProvidersPage() {
                   type="submit"
                   size="sm"
                   disabled={createProviderMutation.isPending}
-                  className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs gap-2"
+                  className="bg-brand-600 hover:bg-brand-500 text-white text-xs gap-2"
                 >
                   {createProviderMutation.isPending && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Create Provider Account

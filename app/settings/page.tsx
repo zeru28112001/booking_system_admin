@@ -128,7 +128,7 @@ export default function SettingsPage() {
 
         {isLoading ? (
           <div className="p-12 text-center text-zinc-500">
-            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
             <p className="text-xs">Loading configuration parameters...</p>
           </div>
         ) : (
@@ -188,7 +188,7 @@ export default function SettingsPage() {
             <Card className="bg-zinc-900/60 border-zinc-800 backdrop-blur">
               <CardHeader className="py-4 border-b border-zinc-800/80">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                  <div className="p-2.5 rounded-xl bg-brand-500/10 text-brand-400 border border-brand-500/20">
                     <Settings className="h-5 w-5" />
                   </div>
                   <div>
@@ -211,7 +211,7 @@ export default function SettingsPage() {
                         id="sPhone"
                         placeholder="+1 (800) 555-0199"
                         {...register('supportPhone')}
-                        className="pl-9 bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                        className="pl-9 bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                       />
                     </div>
                     {errors.supportPhone && (
@@ -230,7 +230,7 @@ export default function SettingsPage() {
                         type="email"
                         placeholder="support@bookingplatform.com"
                         {...register('supportEmail')}
-                        className="pl-9 bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                        className="pl-9 bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                       />
                     </div>
                     {errors.supportEmail && (
@@ -244,7 +244,7 @@ export default function SettingsPage() {
                 <Button
                   type="submit"
                   disabled={saveMutation.isPending}
-                  className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs gap-2 shadow-lg shadow-indigo-600/20"
+                  className="bg-brand-600 hover:bg-brand-500 text-white text-xs gap-2 shadow-lg shadow-brand-600/20"
                 >
                   {saveMutation.isPending ? (
                     <Loader2 className="h-4 w-4 animate-spin" />

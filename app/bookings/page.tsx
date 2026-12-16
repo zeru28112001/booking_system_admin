@@ -154,7 +154,7 @@ export default function BookingsPage() {
       case 'in_progress':
       case 'accepted':
         return (
-          <Badge variant="outline" className="border-indigo-500/30 text-indigo-400 bg-indigo-500/10 text-[10px] gap-1">
+          <Badge variant="outline" className="border-brand-500/30 text-brand-400 bg-brand-500/10 text-[10px] gap-1">
             <Clock className="h-3 w-3" /> {s === 'in_progress' ? 'In Progress' : 'Accepted'}
           </Badge>
         );
@@ -218,7 +218,7 @@ export default function BookingsPage() {
               <TabsTrigger value="pending" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-amber-400 text-xs">
                 Pending
               </TabsTrigger>
-              <TabsTrigger value="accepted" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-indigo-400 text-xs">
+              <TabsTrigger value="accepted" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-brand-400 text-xs">
                 Accepted
               </TabsTrigger>
               <TabsTrigger value="completed" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-emerald-400 text-xs">
@@ -236,7 +236,7 @@ export default function BookingsPage() {
               placeholder="Search bookings..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-9 bg-zinc-900 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+              className="pl-9 bg-zinc-900 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
             />
           </div>
         </div>
@@ -255,7 +255,7 @@ export default function BookingsPage() {
                   setLimit(Number(e.target.value));
                   setPage(1);
                 }}
-                className="bg-zinc-950 border border-zinc-800 text-zinc-200 text-xs rounded px-2 py-1 focus:outline-none focus:border-indigo-500"
+                className="bg-zinc-950 border border-zinc-800 text-zinc-200 text-xs rounded px-2 py-1 focus:outline-none focus:border-brand-500"
               >
                 <option value={5}>5 per page</option>
                 <option value={10}>10 per page</option>
@@ -267,7 +267,7 @@ export default function BookingsPage() {
           <CardContent className="p-0">
             {isLoading || isAuthLoading ? (
               <div className="p-12 text-center text-zinc-500">
-                <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+                <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
                 <p className="text-xs">Fetching bookings data...</p>
               </div>
             ) : filteredBookings.length === 0 ? (
@@ -359,7 +359,7 @@ export default function BookingsPage() {
             <DialogHeader>
               <DialogTitle className="text-lg font-bold text-zinc-100">Booking Details</DialogTitle>
               <DialogDescription className="text-xs text-zinc-400">
-                Reference ID: <span className="font-mono text-indigo-400">{selectedBooking?._id || selectedBooking?.id}</span>
+                Reference ID: <span className="font-mono text-brand-400">{selectedBooking?._id || selectedBooking?.id}</span>
               </DialogDescription>
             </DialogHeader>
 

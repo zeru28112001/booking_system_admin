@@ -178,7 +178,7 @@ export default function DashboardPage() {
               <CardTitle className="text-xs font-semibold text-zinc-400 uppercase tracking-wider">
                 Total Bookings
               </CardTitle>
-              <div className="p-2 rounded-lg bg-indigo-500/10 text-indigo-400">
+              <div className="p-2 rounded-lg bg-brand-500/10 text-brand-400">
                 <Calendar className="h-4 w-4" />
               </div>
             </CardHeader>
@@ -188,7 +188,7 @@ export default function DashboardPage() {
               </div>
               <Link
                 href="/bookings"
-                className="inline-flex items-center gap-1 text-[11px] text-indigo-400 hover:text-indigo-300 font-medium mt-2 transition-colors"
+                className="inline-flex items-center gap-1 text-[11px] text-brand-400 hover:text-brand-300 font-medium mt-2 transition-colors"
               >
                 Open Bookings Explorer <ArrowUpRight className="h-3 w-3" />
               </Link>
@@ -224,7 +224,7 @@ export default function DashboardPage() {
               <Card className="bg-zinc-900/40 hover:bg-zinc-900 border-zinc-800 transition-all cursor-pointer group">
                 <CardContent className="p-5 flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 group-hover:scale-105 transition-transform">
+                    <div className="p-2.5 rounded-xl bg-brand-500/10 text-brand-400 group-hover:scale-105 transition-transform">
                       <Grid className="h-5 w-5" />
                     </div>
                     <div>

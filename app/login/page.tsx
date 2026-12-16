@@ -79,7 +79,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen w-full bg-zinc-950 flex items-center justify-center p-6 relative overflow-hidden">
       {/* Background visual elements */}
-      <div className="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -top-40 -left-40 w-96 h-96 bg-brand-600/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-purple-600/10 rounded-full blur-3xl pointer-events-none" />
 
       <Card className="w-full max-w-md bg-zinc-900/90 border-zinc-800 backdrop-blur-xl shadow-2xl relative z-10 rounded-2xl">
@@ -136,7 +136,7 @@ export default function LoginPage() {
                   placeholder="admin@booklocal.com or 09999999999"
                   disabled={isLockedOut}
                   {...register('identifier')}
-                  className="h-11 pl-10 bg-zinc-950/70 border-zinc-800 text-zinc-100 placeholder:text-zinc-600 text-sm focus-visible:ring-indigo-500 disabled:opacity-50 rounded-xl"
+                  className="h-11 pl-10 bg-zinc-950/70 border-zinc-800 text-zinc-100 placeholder:text-zinc-600 text-sm focus-visible:ring-brand-500 disabled:opacity-50 rounded-xl"
                 />
               </div>
               {errors.identifier && (
@@ -156,7 +156,7 @@ export default function LoginPage() {
                   placeholder="••••••••"
                   disabled={isLockedOut}
                   {...register('password')}
-                  className="h-11 pl-10 bg-zinc-950/70 border-zinc-800 text-zinc-100 placeholder:text-zinc-600 text-sm focus-visible:ring-indigo-500 disabled:opacity-50 rounded-xl"
+                  className="h-11 pl-10 bg-zinc-950/70 border-zinc-800 text-zinc-100 placeholder:text-zinc-600 text-sm focus-visible:ring-brand-500 disabled:opacity-50 rounded-xl"
                 />
               </div>
               {errors.password && (
@@ -169,7 +169,7 @@ export default function LoginPage() {
             <Button
               type="submit"
               disabled={isSubmitting || isLockedOut}
-              className="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm h-11 rounded-xl shadow-xl shadow-indigo-600/25 disabled:bg-zinc-800 disabled:text-zinc-500 transition-all"
+              className="w-full bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm h-11 rounded-xl shadow-xl shadow-brand-600/25 disabled:bg-zinc-800 disabled:text-zinc-500 transition-all"
             >
               {isSubmitting ? (
                 <>

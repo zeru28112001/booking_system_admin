@@ -230,7 +230,7 @@ export default function CategoriesPage() {
             <Button
               onClick={handleOpenCreate}
               size="sm"
-              className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs gap-2 shadow-lg shadow-indigo-600/20"
+              className="bg-brand-600 hover:bg-brand-500 text-white text-xs gap-2 shadow-lg shadow-brand-600/20"
             >
               <Plus className="h-4 w-4" /> Add New Category
             </Button>
@@ -240,7 +240,7 @@ export default function CategoriesPage() {
         {/* Category Cards Grid */}
         {isLoading ? (
           <div className="p-12 text-center text-zinc-500">
-            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-indigo-500" />
+            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-brand-500" />
             <p className="text-xs">Loading categories...</p>
           </div>
         ) : categories.length === 0 ? (
@@ -255,7 +255,7 @@ export default function CategoriesPage() {
                 <Card key={cat._id} className="bg-zinc-900/60 border-zinc-800 backdrop-blur flex flex-col justify-between">
                   <CardHeader className="pb-3">
                     <div className="flex items-center justify-between">
-                      <div className="h-10 w-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center">
+                      <div className="h-10 w-10 rounded-xl bg-brand-500/10 border border-brand-500/20 text-brand-400 flex items-center justify-center">
                         <IconComp className="h-5 w-5" />
                       </div>
                       <Badge
@@ -323,7 +323,7 @@ export default function CategoriesPage() {
                     id="catName"
                     placeholder="e.g. Hair Cut & Barber"
                     {...register('name')}
-                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                   />
                   {errors.name && (
                     <p className="text-xs text-red-400">{errors.name.message}</p>
@@ -338,7 +338,7 @@ export default function CategoriesPage() {
                     id="catNameMm"
                     placeholder="ဥပမာ- ဆံပင်ညှပ်နှင့် ဆလုန်း"
                     {...register('name_mm')}
-                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                    className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                   />
                 </div>
               </div>
@@ -359,7 +359,7 @@ export default function CategoriesPage() {
                         onClick={() => setValue('iconName', item.id)}
                         className={`p-2.5 rounded-lg border flex flex-col items-center gap-1.5 transition-all text-center ${
                           isSelected
-                            ? 'bg-indigo-600/20 border-indigo-500 text-indigo-400 ring-2 ring-indigo-500/30'
+                            ? 'bg-brand-600/20 border-brand-500 text-brand-400 ring-2 ring-brand-500/30'
                             : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800'
                         }`}
                       >
@@ -382,7 +382,7 @@ export default function CategoriesPage() {
                   id="catDesc"
                   placeholder="Brief summary of services in this category..."
                   {...register('description')}
-                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-indigo-500"
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
                 />
               </div>
 
@@ -418,7 +418,7 @@ export default function CategoriesPage() {
                 <Button
                   type="submit"
                   disabled={saveMutation.isPending}
-                  className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs"
+                  className="bg-brand-600 hover:bg-brand-500 text-white text-xs"
                 >
                   {saveMutation.isPending ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Save Category'}
                 </Button>
