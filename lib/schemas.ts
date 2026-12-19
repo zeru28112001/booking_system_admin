@@ -31,7 +31,9 @@ export type CreateProviderFormData = z.infer<typeof createProviderSchema>;
 
 export const bannerSchema = z.object({
   title: z.string().min(2, 'Banner title must be at least 2 characters'),
+  title_mm: z.string().optional(),
   subtitle: z.string().min(2, 'Subtitle must be at least 2 characters'),
+  subtitle_mm: z.string().optional(),
   imageUrl: z.string().optional(),
   targetCategoryId: z.string().optional(),
   sortOrder: z.number().min(0, 'Sort order must be 0 or greater'),

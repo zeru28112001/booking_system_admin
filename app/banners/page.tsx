@@ -28,7 +28,9 @@ interface Category {
 interface Banner {
   _id: string;
   title: string;
+  title_mm?: string;
   subtitle: string;
+  subtitle_mm?: string;
   iconName?: string;
   imageUrl?: string;
   targetCategoryId?: string | { _id?: string; id?: string; name?: string };
@@ -86,7 +88,9 @@ export default function BannersPage() {
     resolver: zodResolver(bannerSchema),
     defaultValues: {
       title: '',
+      title_mm: '',
       subtitle: '',
+      subtitle_mm: '',
       imageUrl: '',
       targetCategoryId: 'none',
       sortOrder: 0,
@@ -100,7 +104,9 @@ export default function BannersPage() {
     mutationFn: async (data: BannerFormData) => {
       const bodyData = {
         title: data.title.trim(),
+        title_mm: data.title_mm?.trim() || '',
         subtitle: data.subtitle.trim(),
+        subtitle_mm: data.subtitle_mm?.trim() || '',
         imageUrl: data.imageUrl?.trim() || undefined,
         targetCategoryId: data.targetCategoryId === 'none' || !data.targetCategoryId ? undefined : data.targetCategoryId,
         sortOrder: Number(data.sortOrder),
@@ -148,7 +154,9 @@ export default function BannersPage() {
     setEditingBanner(null);
     reset({
       title: '',
+      title_mm: '',
       subtitle: '',
+      subtitle_mm: '',
       imageUrl: '',
       targetCategoryId: 'none',
       sortOrder: 0,
@@ -165,7 +173,9 @@ export default function BannersPage() {
 
     reset({
       title: b.title,
+      title_mm: b.title_mm || '',
       subtitle: b.subtitle,
+      subtitle_mm: b.subtitle_mm || '',
       imageUrl: b.imageUrl || '',
       targetCategoryId: catId || 'none',
       sortOrder: b.sortOrder ?? 0,
@@ -335,6 +345,18 @@ export default function BannersPage() {
               </div>
 
               <div className="space-y-1.5">
+                <Label htmlFor="bannerTitleMm" className="text-xs font-semibold text-zinc-300">
+                  Banner Title (Myanmar)
+                </Label>
+                <Input
+                  id="bannerTitleMm"
+                  placeholder="ဥပမာ- နွေရာသီ Spa အထူးလျှော့စျေး 20%"
+                  {...register('title_mm')}
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
+                />
+              </div>
+
+              <div className="space-y-1.5">
                 <Label htmlFor="bannerSub" className="text-xs font-semibold text-zinc-300">
                   Subtitle / Promo Text
                 </Label>
@@ -347,6 +369,18 @@ export default function BannersPage() {
                 {errors.subtitle && (
                   <p className="text-xs text-red-400">{errors.subtitle.message}</p>
                 )}
+              </div>
+
+              <div className="space-y-1.5">
+                <Label htmlFor="bannerSubMm" className="text-xs font-semibold text-zinc-300">
+                  Subtitle (Myanmar)
+                </Label>
+                <Input
+                  id="bannerSubMm"
+                  placeholder="ဥပမာ- ယနေ့ဘိုကင်လုပ်ပြီး အထူးဝန်ဆောင်မှုခံစားလိုက်ပါ"
+                  {...register('subtitle_mm')}
+                  className="bg-zinc-950 border-zinc-800 text-zinc-100 text-xs focus-visible:ring-brand-500"
+                />
               </div>
 
               <div className="space-y-1.5">
